@@ -1,0 +1,18 @@
+{
+  "name": "cesium-lazy-demo",
+  "version": "1.0.0",
+  "description": "Interactive demo for lazy Cesium loading",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev":   "vite --port 3000",
+    "build": "vite build",
+    "start": "vite preview --port 3000"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "cesium":      "^1.114.0",
+    "typescript":  "^5.3.3",
+    "vite":        "^5.0.0"
+  }
+}

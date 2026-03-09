@@ -1,0 +1,10 @@
+{
+  "name": "cesium-lazy-loader",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lazy remote Cesium loading — on-prem safe, zero bundle cost",
+  "scripts": {
+    "install-all": "node install.js",
+    "start":       "node start.js"
+  }
+}
